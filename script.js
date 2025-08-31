@@ -111,7 +111,7 @@ function initializePricingCards() {
                 "Sauvegarde automatique"
             ],
             buttonLabel: "Choisir Pro",
-            isFeatured: true,
+            isFeatured: false,
             onClick: (card) => {
                 card.showSuccessMessage(`Plan ${card.title} activé avec succès !`);
                 // Ici vous pouvez ajouter votre logique métier

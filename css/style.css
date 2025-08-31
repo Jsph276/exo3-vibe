@@ -6,7 +6,7 @@
 
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background: linear-gradient(135deg, #e8ea66 0%, #9f4ba2 100%);
+    background: linear-gradient(135deg, #667eea 0%, #eef4ff 50%, #667eea 100%);
     min-height: 100vh;
     display: flex;
     align-items: center;
@@ -23,7 +23,7 @@ body {
 }
 
 .pricing-card {
-    background: #ffffff;
+    background: #eef4ff;
     border-radius: 20px;
     padding: 2rem;
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
@@ -53,6 +53,10 @@ body {
 .pricing-card.featured {
     border: 2px solid #667eea;
     transform: scale(1.05);
+}
+
+.pricing-card.featured:hover {
+    transform: scale(1.05) translateY(-10px);
 }
 
 .pricing-card.featured::before {
